@@ -1,0 +1,8 @@
+requests
+pandas
+numpy
+matplotlib
+seaborn
+google-cloud-bigquery
+pyarrow
+db-dtypes
