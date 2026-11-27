@@ -7,7 +7,7 @@ Scrapes MetaMask Buy quotes through the public quote API (no Selenium or Puppete
 - Markets: US (New Jersey region), UK, DE, in local currencies (USD, GBP, EUR)
 - Amounts: bin midpoints of 30–30,000: 45, 90, 185, 375, 750, 1750, 3750, 7500, 20000
 - Payment methods: debit/credit card in all markets; rev-pay in US and DE
-- Data: 4 snapshots, 1,682 rows, about 6:20 PM to 9:54 PM ET on Nov 26, 2026
+- Data: 5 snapshots, 2,104 rows: four on Thanksgiving evening (about 6:20 PM to 9:54 PM ET, Nov 26) and one on Friday afternoon (about 2:10 PM ET, Nov 27)
 - BigQuery: project `onramp-case`, dataset `onramp`, tables `quotes` and `coverage`
 
 ## Notebook
@@ -24,7 +24,7 @@ Re-running the snapshot cell makes live API calls and appends a new snapshot to 
 The API returns quotes only when a wallet address is supplied. The address in the notebook is a throwaway wallet with no funds, used only so the calls return quotes.
 
 ## Caveats
-- One evening (Thanksgiving), about 3.5 hours, so results may not generalise to other days or times.
+- Two short windows (Thanksgiving evening and Black Friday afternoon), so results may not generalise to other days or times.
 - US data is New Jersey only. One wallet was used.
 - No conversion data, so the pricing strategy relies on assumed elasticity that would be tested with randomized price experiments.
 - Some spreads are negative (for example Banxa stablecoins, about −1.2%) and are unexplained, so they need verification.
